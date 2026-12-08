@@ -187,6 +187,32 @@ html, body {
   cursor: not-allowed;
 }
 
+.demo-credentials {
+  margin-top: 20px;
+  padding: 12px 14px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.demo-credentials p {
+  margin: 0;
+}
+
+.demo-credentials .demo-title {
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.demo-credentials span {
+  color: #0f172a;
+  font-weight: 500;
+}
+
 .login-footer {
   margin-top: 24px;
   text-align: center;

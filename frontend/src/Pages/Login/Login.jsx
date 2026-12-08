@@ -89,6 +89,12 @@ function Login() {
           </button>
         </form>
 
+        <div className="demo-credentials">
+          <p className="demo-title">Demo Access</p>
+          <p>Email: <span>ajitlookforbest@gmail.com</span></p>
+          <p>Password: <span>123456</span></p>
+        </div>
+
         <div className="login-footer">
           <p>
             Don't have an account?{" "}
